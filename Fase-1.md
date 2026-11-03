@@ -6,7 +6,7 @@ As entregas da Fase 1, conforme especificadas no roteiro, são:
 Além disso, por ser a primeira fase, foi feita uma reunião de alinhamento sobre o roteiro do trabalho.
 
 ## Elis
-- Criação do repositório e do layout inicial da Wiki
+- Criação e configuração do repositório e do layout inicial da Wiki
 - Participação na reunião de alinhamento
 - Refinamento do diagrama de contexto
 - Proposta inicial do diagrama dos stakeholders
