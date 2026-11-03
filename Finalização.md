@@ -1,6 +1,6 @@
 # Divisão de tarefas da Fase Final
 
-A fase final do projeto tratou da revisão do relatório e dos ajustes no repositório para a entrega final
+A fase final do projeto tratou da revisão do relatório e dos ajustes no repositório para a entrega final.
 
 ## Elis
 (adicionar tarefas que participou)
