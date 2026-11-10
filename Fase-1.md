@@ -10,24 +10,19 @@ Além disso, por ser a primeira fase, foi feita uma reunião de alinhamento sobr
 - Participação na reunião de alinhamento
 - Refinamento do diagrama de contexto
 - Proposta inicial do diagrama dos stakeholders
+- Modelo final do diagrama dos stakeholders
 
 ## João Victor
 - Criação do documento editável do relatório
 - Participação na reunião de alinhamento
 - Proposta inicial do diagrama de contexto
 - Refinamento do diagrama dos stakeholders
-- Elaboração dos diagramas no draw.io
-
-(adicionar tarefas que participou)
+- Modelo final do diagrama de contexto
 
 ## Luiz Felipe
 - Refinamento do diagrama de contexto
 - Refinamento do diagrama dos stakeholders
 
-(adicionar tarefas que participou)
-
 ## Paulo Octavio
 - Participação na reunião de alinhamento
 - Refinamento do diagrama de contexto
-
-(adicionar tarefas que participou)
