@@ -5,13 +5,17 @@ As entregas da Fase 3, conforme especificadas no roteiro, são:
 - Impact Map
 
 ## Elis
-(adicionar tarefas que participou)
+- Alinhamento sobre as mudanças no goal model
+- Proposta inicial do impact map
 
 ## João Victor
-(adicionar tarefas que participou)
+- Alinhamento sobre as mudanças no goal model
+- Validação e refatoração do impact map
 
 ## Luiz Felipe
-(adicionar tarefas que participou)
+- Alinhamento sobre as mudanças no goal model
+- Alinhamento sobre os entregáveis do impact map
 
 ## Paulo Octavio
-(adicionar tarefas que participou)
+- Alinhamento sobre as mudanças no goal model
+- Alinhamento sobre os impactos do impact map
